@@ -26,7 +26,7 @@ h1 {
   white-space: nowrap;
   text-transform: uppercase;
   letter-spacing: 0.01em;
-  color: #ff0000;
+  color: #00aa00;
   margin: 0 0 0.5rem;
 }
 
@@ -61,19 +61,13 @@ h3 {
 
 .pro-header-subtitle {
   display: flex;
-  align-items: center;
   justify-content: center;
-  gap: 0.9rem;
 }
 
-.pro-header-subtitle h2 {
-  font-size: clamp(1.5rem, 4.5vw, 2.75rem);
-}
-
-.pro-rose {
+.pro-logo {
   height: clamp(1.5rem, 4.5vw, 2.75rem);
   width: auto;
-  flex-shrink: 0;
+  max-width: 100%;
 }
 
 #profile-picture {
